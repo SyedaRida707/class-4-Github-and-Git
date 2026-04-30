@@ -1,0 +1,4 @@
+in github we can add or push code in 3 ways
+Command  line
+upload file
+create file
